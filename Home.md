@@ -2,6 +2,8 @@
 
 I found that I was forgetting to flip the initiative tracker, and so I decided to make something that would be its own fun little element to the game.
 
+Demo: https://www.youtube.com/watch?v=q9OXkD8ghBs
+
 ## Components
 * Arduino Yun (https://www.arduino.cc/en/Main/ArduinoBoardYun)
 * 128x64 OLED LCD display (I used this one: http://amzn.com/B00O2LLT30)
