@@ -9,6 +9,9 @@ I found that I was forgetting to flip the initiative tracker, and so I decided t
 * USB to headphone jack audio adapter (http://amzn.com/B00IRVQ0F8)
 * MicroSD card in the Yun
 
+## Scripts
+Put the files in the Scripts folder into `/root/` on the Yun. See Sound Effects for more details.
+
 ## Sound effects
 This contraption will play random audio sounds, but you'll have to find those yourself. By default the scripts look in `/mnt/sd/sounds/` and `/mnt/sd/sounds/pewpew/`. The sounds directory is created on the MicroSD card. You'll need to rename files with spaces and such. See the playRandom script for some additional information.
 
